@@ -5,7 +5,7 @@ it instead of a real thermal printer: it listens on TCP port 9100, renders the
 receipt live — the paper physically rises out of the tray — and archives every
 cut receipt to disk.
 
-![MockPrinter rendering a receipt](docs/screenshot.png)
+![MockPrinter rendering a receipt — the printer is entirely generated artwork](docs/screenshot.png)
 
 ## Why
 
@@ -39,7 +39,10 @@ slide animation, and saves a `.txt` copy into `Receipts/` beside the exe.
 
 ## The controls
 
-Everything on the printer is clickable where you would expect it to be:
+The whole front panel is live — every control is clickable right where you would
+expect it on a real unit.
+
+![The MP-9100 at rest](docs/at-rest.png)
 
 | Control | Action |
 | --- | --- |
@@ -47,6 +50,17 @@ Everything on the printer is clickable where you would expect it to be:
 | **FEED** button | Tear off and clear the paper |
 | **SAVE PDF** button | Export the current paper to a PDF |
 | Tape label boxes | Printer name (cosmetic), listening port, this machine's IP |
+
+<table>
+<tr>
+<td width="50%"><img src="docs/controls.png" alt="Status LEDs, SAVE PDF and FEED buttons" width="200"></td>
+<td width="50%"><img src="docs/tape-label.png" alt="Tape label with printer name, port and IP" width="260"></td>
+</tr>
+<tr>
+<td>Status LEDs and the SAVE&nbsp;PDF / FEED buttons.</td>
+<td>Name and port are set right on the tape label; the IP updates itself.</td>
+</tr>
+</table>
 
 Change the port by typing a new one on the tape label and pressing Enter — the
 server restarts on the new port immediately.
