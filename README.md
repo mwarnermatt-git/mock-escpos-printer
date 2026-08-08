@@ -37,6 +37,19 @@ $s.Write($bytes, 0, $bytes.Length); $c.Close()
 The cut command (`GS V`) plays the blade sound, tears the receipt off with the
 slide animation, and saves a `.txt` copy into `Receipts/` beside the exe.
 
+## Building a standalone copy
+
+To hand someone a copy that runs without installing the .NET runtime, publish a
+self-contained build:
+
+```powershell
+.\publish.ps1
+```
+
+This drops a single-file `MockPrinter.exe` (plus its `Assets\` folder) into
+`publish\win-x64\`. Pass `-Runtime win-arm64` for ARM devices, or
+`-SingleFile:$false` to leave the runtime as loose DLLs beside the exe.
+
 ## The controls
 
 The whole front panel is live — every control is clickable right where you would

@@ -89,9 +89,20 @@ namespace MockPrinter
             pictureBoxTapeLabel.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBoxTapeLabel.BackColor = Color.Transparent;
 
-            string iconPath = Path.Combine(AssetsDirectory, "app_icon.ico");
-            if (File.Exists(iconPath))
-                Icon = new Icon(iconPath);
+            // Prefer the crisp multi-resolution .ico when it sits beside the exe;
+            // in a single-file publish it does not, so fall back to the icon
+            // embedded in the executable itself (same art, via ApplicationIcon).
+            try
+            {
+                string iconPath = Path.Combine(AssetsDirectory, "app_icon.ico");
+                Icon = File.Exists(iconPath)
+                    ? new Icon(iconPath)
+                    : Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+            }
+            catch (Exception ex) when (ex is IOException or ArgumentException)
+            {
+                // Keep the default window icon.
+            }
 
             _cutSound = TryLoadSound(Path.Combine(AssetsDirectory, "quick_print_with_cut.wav"));
 
