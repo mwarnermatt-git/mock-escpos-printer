@@ -1,0 +1,10 @@
+# Build outputs
+bin/
+obj/
+
+# IDE state
+.vs/
+*.user
+
+# Receipts printed during local testing
+Receipts/

@@ -1,0 +1,30 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- App icon: a receipt rising out of a thermal printer. Bold shapes so it
+       still reads at 16x16. -->
+  <defs>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a414a"/>
+      <stop offset="1" stop-color="#23272d"/>
+    </linearGradient>
+    <linearGradient id="paperGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8eaec"/>
+    </linearGradient>
+  </defs>
+
+  <!-- receipt paper -->
+  <rect x="72" y="18" width="112" height="92" rx="8" fill="url(#paperGrad)"/>
+  <rect x="88" y="38" width="80" height="7" rx="3.5" fill="#b6bbc2"/>
+  <rect x="88" y="55" width="58" height="7" rx="3.5" fill="#b6bbc2"/>
+  <rect x="88" y="72" width="70" height="7" rx="3.5" fill="#b6bbc2"/>
+
+  <!-- printer body -->
+  <rect x="24" y="94" width="208" height="132" rx="30" fill="url(#bodyGrad)"/>
+  <rect x="24" y="186" width="208" height="40" rx="20" fill="#1a1e23"/>
+
+  <!-- paper slot -->
+  <rect x="52" y="104" width="152" height="20" rx="10" fill="#101317"/>
+
+  <!-- power LED -->
+  <circle cx="200" cy="200" r="9" fill="#3fe08a"/>
+</svg>

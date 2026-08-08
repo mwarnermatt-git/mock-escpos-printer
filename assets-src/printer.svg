@@ -1,0 +1,160 @@
+<svg width="1110" height="799" viewBox="0 0 1110 799" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <!--
+    MOCKPRINT MP-9100 — original artwork for the MockPrinter app window.
+    Drawn at the exact client size of the form (1110x799). Regions that must
+    stay aligned with controls in Form1.Designer.cs:
+      paper slot mouth ....... x 260-810, paper bottom edge rests at y 345
+      SAVE PDF button ........ 858,150  140x44
+      FEED button ............ 858,205  140x112
+      power rocker ........... 812,620  94x54   (hotspot 809,624 100x45)
+      tape label area ........ 138,562  187x123 (separate tape_label.png)
+      status text strip ...... y ~700-730 on the base plinth
+    IMPORTANT: never use pure #000000 — the app keys black as transparent.
+  -->
+  <defs>
+    <linearGradient id="lidGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#454d57"/>
+      <stop offset="0.25" stop-color="#373e46"/>
+      <stop offset="1" stop-color="#292e35"/>
+    </linearGradient>
+    <linearGradient id="faceGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c3138"/>
+      <stop offset="1" stop-color="#1f2329"/>
+    </linearGradient>
+    <linearGradient id="baseGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1d22"/>
+      <stop offset="1" stop-color="#121518"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b424b"/>
+      <stop offset="1" stop-color="#272c32"/>
+    </linearGradient>
+    <linearGradient id="rockerGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#353b43"/>
+      <stop offset="0.5" stop-color="#292e35"/>
+      <stop offset="0.52" stop-color="#22262c"/>
+      <stop offset="1" stop-color="#1d2126"/>
+    </linearGradient>
+    <linearGradient id="tearGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a717a"/>
+      <stop offset="0.45" stop-color="#4a5058"/>
+      <stop offset="1" stop-color="#33383f"/>
+    </linearGradient>
+    <linearGradient id="mouthGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0f12"/>
+      <stop offset="1" stop-color="#1a1e23"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="0.5" cy="0" r="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edgeShadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0c0f13" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#0c0f13" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edgeShadeR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#0c0f13" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#0c0f13" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="teeth" width="11" height="8" patternUnits="userSpaceOnUse" x="254" y="350">
+      <path d="M0 8 L5.5 0 L11 8 Z" fill="#565d66"/>
+    </pattern>
+    <filter id="btnShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0a0d11" flood-opacity="0.55"/>
+    </filter>
+    <filter id="ledGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="4.5"/>
+    </filter>
+    <clipPath id="bodyClip">
+      <path d="M70 103 Q70 55 118 55 H992 Q1040 55 1040 103 V723 Q1040 745 1018 745 H92 Q70 745 70 723 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- ================= BODY ================= -->
+  <g clip-path="url(#bodyClip)">
+    <rect x="70" y="55" width="970" height="690" fill="url(#faceGrad)"/>
+    <!-- lid -->
+    <rect x="70" y="55" width="970" height="283" fill="url(#lidGrad)"/>
+    <rect x="70" y="55" width="970" height="130" fill="url(#sheen)"/>
+    <!-- flip-open paper cover: seam outline around the slot, hinged at the body seam -->
+    <path d="M180 338 V124 Q180 94 210 94 H810 Q840 94 840 124 V338" fill="#ffffff" fill-opacity="0.02" stroke="#171b20" stroke-width="2.5"/>
+    <path d="M183.5 338 V125 Q183.5 97.5 211 97.5 H809 Q836.5 97.5 836.5 125 V338" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+    <!-- lid/face seam -->
+    <rect x="70" y="337" width="970" height="2.5" fill="#14171c"/>
+    <rect x="70" y="339.5" width="970" height="1.5" fill="#ffffff" opacity="0.05"/>
+    <rect x="70" y="341" width="970" height="24" fill="#ffffff" opacity="0.025"/>
+    <!-- lower chassis panel line -->
+    <rect x="70" y="545" width="970" height="2" fill="#191d22"/>
+    <rect x="70" y="547" width="970" height="1" fill="#ffffff" opacity="0.03"/>
+    <!-- base plinth -->
+    <rect x="70" y="685" width="970" height="2" fill="#101318"/>
+    <rect x="70" y="687" width="970" height="58" fill="url(#baseGrad)"/>
+    <rect x="70" y="729" width="970" height="16" fill="#0d1014" opacity="0.55"/>
+    <!-- curvature shading at the sides -->
+    <rect x="70" y="55" width="85" height="690" fill="url(#edgeShadeL)"/>
+    <rect x="955" y="55" width="85" height="690" fill="url(#edgeShadeR)"/>
+  </g>
+
+  <!-- ================= PAPER SLOT ================= -->
+  <text x="238" y="274" text-anchor="end" font-size="11" letter-spacing="2.5" fill="#5d646c" font-weight="600">80mm</text>
+  <rect x="246" y="284" width="578" height="92" rx="16" fill="#1c2026" stroke="#15181d" stroke-width="1.5"/>
+  <rect x="260" y="300" width="550" height="48" rx="8" fill="url(#mouthGrad)" stroke="#0b0d10" stroke-width="1"/>
+  <!-- serrated tear bar -->
+  <rect x="254" y="350" width="561" height="8" fill="url(#teeth)"/>
+  <rect x="254" y="358" width="561" height="10" fill="url(#tearGrad)"/>
+  <rect x="254" y="366" width="561" height="2" fill="#0f1216"/>
+
+  <!-- ================= STATUS LEDS ================= -->
+  <g>
+    <circle cx="872" cy="78" r="9" fill="#3fe08a" opacity="0.5" filter="url(#ledGlow)"/>
+    <circle cx="872" cy="78" r="5.5" fill="#3fe08a"/>
+    <text x="890" y="83" font-size="11" letter-spacing="2" fill="#7c838b" font-weight="600">POWER</text>
+    <circle cx="872" cy="104" r="5.5" fill="#52343a"/>
+    <text x="890" y="109" font-size="11" letter-spacing="2" fill="#7c838b" font-weight="600">ERROR</text>
+    <circle cx="872" cy="130" r="5.5" fill="#6b5c33"/>
+    <text x="890" y="135" font-size="11" letter-spacing="2" fill="#7c838b" font-weight="600">PAPER</text>
+  </g>
+
+  <!-- ================= SAVE PDF BUTTON (hotspot 858,150 140x44) ================= -->
+  <g filter="url(#btnShadow)">
+    <rect x="858" y="150" width="140" height="44" rx="10" fill="url(#btnGrad)"/>
+    <rect x="859" y="151" width="138" height="42" rx="9" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  </g>
+  <text x="928" y="178" font-size="15" letter-spacing="2" font-weight="600" fill="#ced3d9" text-anchor="middle">SAVE PDF</text>
+
+  <!-- ================= FEED BUTTON (hotspot 858,205 140x112) ================= -->
+  <g filter="url(#btnShadow)">
+    <rect x="858" y="205" width="140" height="112" rx="12" fill="url(#btnGrad)"/>
+    <rect x="859" y="206" width="138" height="110" rx="11" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  </g>
+  <g>
+    <rect x="910" y="224" width="36" height="44" rx="3" fill="#dde0e4"/>
+    <path d="M946 224 v10 h-10 z" fill="#b7bcc2"/>
+    <rect x="917" y="236" width="22" height="2.5" rx="1.25" fill="#9aa1a9"/>
+    <rect x="917" y="244" width="22" height="2.5" rx="1.25" fill="#9aa1a9"/>
+    <rect x="917" y="252" width="16" height="2.5" rx="1.25" fill="#9aa1a9"/>
+  </g>
+  <text x="928" y="298" font-size="16" letter-spacing="3" font-weight="600" fill="#ced3d9" text-anchor="middle">FEED</text>
+
+  <!-- ================= BRAND ================= -->
+  <text x="150" y="482" font-size="30" letter-spacing="6" font-weight="700" fill="#c6cbd1">MOCKPRINT</text>
+  <text x="151" y="508" font-size="12" letter-spacing="3" fill="#6f767e">MP-9100 · THERMAL RECEIPT</text>
+
+  <!-- ================= POWER ROCKER (hotspot 809,624 100x45) ================= -->
+  <rect x="812" y="620" width="94" height="54" rx="12" fill="#0e1114"/>
+  <rect x="818" y="626" width="82" height="42" rx="8" fill="url(#rockerGrad)" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <g transform="translate(859,647)" stroke="#a9afb6" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M -4 -6.93 A 8 8 0 1 0 4 -6.93"/>
+    <path d="M 0 -11 V -3"/>
+  </g>
+
+  <!-- vents beside the rocker -->
+  <g>
+    <rect x="934" y="630" width="80" height="3" rx="1.5" fill="#14171b"/>
+    <rect x="934" y="633" width="80" height="1" fill="#ffffff" opacity="0.04"/>
+    <rect x="934" y="643" width="80" height="3" rx="1.5" fill="#14171b"/>
+    <rect x="934" y="646" width="80" height="1" fill="#ffffff" opacity="0.04"/>
+    <rect x="934" y="656" width="80" height="3" rx="1.5" fill="#14171b"/>
+    <rect x="934" y="659" width="80" height="1" fill="#ffffff" opacity="0.04"/>
+  </g>
+</svg>

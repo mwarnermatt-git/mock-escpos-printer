@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "MockPrinter": {
+      "commandName": "Project",
+      "commandLineArgs": "--printerName \"Dine In\" --printerPort 9101"
+    }
+  }
+}

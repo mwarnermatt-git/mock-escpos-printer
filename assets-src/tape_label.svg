@@ -1,0 +1,50 @@
+<svg width="561" height="369" viewBox="0 0 561 369" xmlns="http://www.w3.org/2000/svg">
+  <!--
+    A strip of masking tape stuck to the printer's front, on which the app
+    draws the printer name / port / IP text boxes. Torn on the left, as if
+    ripped off a roll. Displayed at 187x123 (drawn 3x for crispness).
+  -->
+  <defs>
+    <linearGradient id="tapeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eae9e6"/>
+      <stop offset="0.5" stop-color="#e0dfdb"/>
+      <stop offset="1" stop-color="#d3d2ce"/>
+    </linearGradient>
+    <filter id="tapeShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="5" dy="8" stdDeviation="8" flood-color="#101215" flood-opacity="0.38"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="2" seed="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.2 0.2 0.2 0 0"/>
+    </filter>
+    <clipPath id="tapeClip">
+      <path id="tapeShape" d="M58 42 H510 Q536 42 536 68 V304 Q536 330 510 330 H49 L36 318 L47 306 L30 290 L44 275 L34 262 L46 247 L29 231 L43 218 L37 205 L48 190 L31 175 L42 162 L35 148 L47 133 L30 117 L45 104 L38 90 L50 76 L33 62 L46 50 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- tape body with baked shadow -->
+  <g filter="url(#tapeShadow)">
+    <path d="M58 42 H510 Q536 42 536 68 V304 Q536 330 510 330 H49 L36 318 L47 306 L30 290 L44 275 L34 262 L46 247 L29 231 L43 218 L37 205 L48 190 L31 175 L42 162 L35 148 L47 133 L30 117 L45 104 L38 90 L50 76 L33 62 L46 50 Z"
+          fill="url(#tapeGrad)"/>
+  </g>
+
+  <g clip-path="url(#tapeClip)">
+    <!-- paper grain -->
+    <rect x="0" y="0" width="561" height="369" filter="url(#grain)" opacity="0.28"/>
+    <!-- wrinkle streaks -->
+    <path d="M70 120 q120 6 240 2 t 180 -4" fill="none" stroke="#b9b8b4" stroke-width="1.5" opacity="0.45"/>
+    <path d="M70 122 q120 6 240 2 t 180 -4" fill="none" stroke="#f6f5f2" stroke-width="1" opacity="0.5"/>
+    <path d="M96 236 q160 -8 300 -2 t 140 4" fill="none" stroke="#b9b8b4" stroke-width="1.5" opacity="0.35"/>
+    <path d="M96 238 q160 -8 300 -2 t 140 4" fill="none" stroke="#f6f5f2" stroke-width="1" opacity="0.4"/>
+    <!-- fibers pulled loose along the tear -->
+    <path d="M49 330 L36 318 L47 306 L30 290 L44 275 L34 262 L46 247 L29 231 L43 218 L37 205 L48 190 L31 175 L42 162 L35 148 L47 133 L30 117 L45 104 L38 90 L50 76 L33 62 L46 50 L58 42"
+          fill="none" stroke="#c2c1bd" stroke-width="2.5" opacity="0.5"/>
+    <path d="M49 330 L36 318 L47 306 L30 290 L44 275 L34 262 L46 247 L29 231 L43 218 L37 205 L48 190 L31 175 L42 162 L35 148 L47 133 L30 117 L45 104 L38 90 L50 76 L33 62 L46 50 L58 42"
+          fill="none" stroke="#ffffff" stroke-width="1" opacity="0.5" transform="translate(2.5,0)"/>
+    <!-- top and bottom edge highlights (tape curl) -->
+    <rect x="40" y="42" width="500" height="2" fill="#f7f6f3" opacity="0.8"/>
+    <rect x="40" y="326" width="500" height="3" fill="#bdbcb8" opacity="0.55"/>
+    <!-- a stray pen tick, as found on the roll -->
+    <path d="M472 88 q 14 -9 27 -3" fill="none" stroke="#3a4fa8" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

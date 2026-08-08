@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>Assets\app_icon.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Description>A mock ESC/POS network receipt printer for POS development.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- GDI build: resolves installed Windows fonts without a custom IFontResolver -->
+    <PackageReference Include="PDFsharp-GDI" Version="6.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Assets\**">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
